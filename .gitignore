@@ -1,0 +1,22 @@
+# Archivo para impedir que ciertos archivos (bin y obj,etc..) sean rastreados por git
+
+##compilacion
+# Carpetas que no seran agregadas al repositorio, ya que se regreneran nuevamente al compilar el proyecto
+bin/
+obj/
+|
+##IDE
+# Archivos que genera Visual Studio que tampoco es necesario agregar al repositorio
+.vscode/
+.vs/
+*.user
+
+##Archivos temporales
+# Archivo que almacena archivos temporales que no es necesario agregar al repositorio
+*.log
+*.temporales
+
+##Archivos de sistema
+# Archivos del sistema operativo Mac y Windows que no es necesario agregar al repositorio
+.DS_Store
+Thumbs.db
