@@ -17,8 +17,15 @@ Console.WriteLine($"Plataforma: {Environment.OSVersion}"); //Muestra la platafor
 Console.WriteLine($".NET Version: {Environment.Version}"); //Muestra la versión de .NET
 Console.WriteLine("");
 Console.WriteLine("Estructura del proyecto");
+Console.WriteLine("  InventarioApp");
+Console.WriteLine("    |-- Program.cs");
+Console.WriteLine("    |-- InventarioApp.csproj");
+Console.WriteLine("    |-- gitignore");
+Console.WriteLine("    |-- README.md");
+Console.WriteLine("    |-- src/");
+Console.WriteLine("        |--Models/ (Proxima clase)");
 Console.WriteLine("Configuracion .csproj");
 Console.WriteLine("Carpeta src/ Creada");
 Console.WriteLine("Metadatos configurados");
 Console.WriteLine("");
-Console.WriteLine("Proximo paso: Agregar argumentos CLI y configuración de repositorios en Github");
+Console.WriteLine("Proximo paso: Checkpoint");
